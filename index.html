@@ -276,6 +276,7 @@ em{color:var(--green);font-style:normal}
 .cc-email:hover{opacity:.7}
 .cc-phone{font-size:14px;color:rgba(255,255,255,.65);font-weight:600;margin-top:3px}
 </style>
+<script src="https://assets.calendly.com/assets/external/widget.js"></script>
 </head>
 <body>
 
@@ -289,7 +290,7 @@ em{color:var(--green);font-style:normal}
       <a href="#s6">Galleri</a>
       <a href="#s7">Kontakt</a>
     </div>
-    <a href="mailto:markus.hjertqvist@viriba.se" class="nav-cta">Boka kostnadsfri analys</a>
+    <a onclick="Calendly.initPopupWidget({url: 'https://calendly.com/dittkonto'});return false;" class="nav-cta">Boka kostnadsfri analys</a>
   </div>
 </nav>
 
@@ -309,7 +310,7 @@ em{color:var(--green);font-style:normal}
       <div class="hb">Full service – vi sköter allt</div>
     </div>
     <div class="fi d3">
-      <a href="mailto:markus.hjertqvist@viriba.se" class="btn btn-g btn-g-lg">Boka en kostnadsfri analys →</a>
+      <a onclick="Calendly.initPopupWidget({url: 'https://calendly.com/dittkonto'});return false;" class="btn btn-g btn-g-lg">Boka kostnadsfri analys</a>
       <div class="microcopy">Få konkreta siffror på vad din parkering kan generera</div>
     </div>
     <div class="client-ref fi d4">
@@ -348,7 +349,7 @@ em{color:var(--green);font-style:normal}
       </div>
     </div>
     <div class="miss-cta-row fi d4">
-      <a href="mailto:markus.hjertqvist@viriba.se" class="btn btn-g-dark btn">Se vad din parkering kan generera →</a>
+      <a onclick="Calendly.initPopupWidget({url: 'https://calendly.com/dittkonto'});return false;" class="btn btn-g-dark btn">Boka kostnadsfri analys</a>
     </div>
   </div>
 </section>
@@ -420,7 +421,7 @@ em{color:var(--green);font-style:normal}
       </div>
     </div>
     <div style="margin-top:32px" class="fi d3">
-      <a href="mailto:markus.hjertqvist@viriba.se" class="btn btn-g">Boka kostnadsfri analys →</a>
+      <a onclick="Calendly.initPopupWidget({url: 'https://calendly.com/dittkonto'});return false;" class="btn btn-g">Boka kostnadsfri analys</a>
     </div>
   </div>
 </section>
@@ -528,7 +529,7 @@ em{color:var(--green);font-style:normal}
       <div class="mi">Hela processen – från tillstånd till första kronan</div>
     </div>
     <div class="fi d4" style="margin-top:28px;text-align:center">
-      <a href="mailto:markus.hjertqvist@viriba.se" class="btn btn-g btn-g-lg">Boka möte →</a>
+      <a onclick="Calendly.initPopupWidget({url: 'https://calendly.com/dittkonto'});return false;" class="btn btn-g btn-g-lg">Boka kostnadsfri analys</a>
       <div class="microcopy">Vi visar exakt hur du kan öka försäljningen och skapa nya intäkter</div>
     </div>
     <div class="fi d5" style="display:flex;justify-content:center">
@@ -537,13 +538,14 @@ em{color:var(--green);font-style:normal}
         <div>
           <div class="cc-name">Markus Hjertqvist</div>
           <div class="cc-title">ParkSign · Ansvarig säljare</div>
-          <a href="mailto:markus.hjertqvist@viriba.se" class="cc-email">markus.hjertqvist@viriba.se</a>
+          <a onclick="Calendly.initPopupWidget({url: 'https://calendly.com/dittkonto'});return false;" class="cc-email">Boka kostnadsfri analys</a>
           <div class="cc-phone">0705-35 73 73</div>
         </div>
       </div>
     </div>
   </div>
 </section>
+
 
 <script>
 const caps = [
@@ -584,5 +586,8 @@ const gm=document.getElementById('gMain');
 gm.addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});
 gm.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>40)step(dx<0?1:-1);});
 </script>
+<a onclick="Calendly.initPopupWidget({url: 'https://calendly.com/dittkonto'});return false;" style="position:fixed;bottom:0;width:100%;background:#00c17c;text-align:center;padding:15px;color:var(--black);font-weight:700;cursor:pointer;z-index:250;">
+  Boka kostnadsfri analys
+</a>
 </body>
 </html>
